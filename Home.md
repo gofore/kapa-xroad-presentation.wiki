@@ -3,7 +3,7 @@
 ## Aiheet
 
 1. Aamukahvi / esittäytymiset
-2. KaPA yleisesittely ([pdf](pdf/kapa-yleisestittely.pdf))
+2. KaPA yleisesittely ([pdf](pdf/kapa-yleisesittely.pdf))
 3. Palveluväylän yleisesittely 
 4. Väylän käyttö / suunnitteluohjeet - mitä väylään ja mitä ei? 
 5. X-Road SOAP-protokolla ja WSDLn erikoispiirteet (pdf)
