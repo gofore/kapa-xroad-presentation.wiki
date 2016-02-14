@@ -3,17 +3,17 @@
 ## Aiheet
 
 1. Aamukahvi / esittäytymiset
-2. KaPA yleisesittely
+2. KaPA yleisesittely ([pdf](pdf/kapa-yleisestittely.pdf))
 3. Palveluväylän yleisesittely 
 4. Väylän käyttö / suunnitteluohjeet - mitä väylään ja mitä ei? 
-5. X-Road SOAP-protokolla ja WSDLn erikoispiirteet
-6. Member / subsystem käsitteet ja kenttien "täyttöohjeet"
+5. X-Road SOAP-protokolla ja WSDLn erikoispiirteet (pdf)
+6. Member / subsystem käsitteet ja kenttien "täyttöohjeet" (pdf)
 7. Palvelun kutsuminen (demo) 
-8. Adapter service -keskustelu / suunnittelu
+8. Adapter service -keskustelu / suunnittelu (pdf)
 9. Vaatimukset palvelinalustalle 
-10. Liityntäpalvelimen asennus
-11. Varmenteet
+10. Liityntäpalvelimen asennus (pdf)
+11. Varmenteet (pdf)
 12. Liityntäpalvelimen arkkitehtuuri 
 13. Palvelun konffaaminen (demo) 
-14. Muut admin-toiminnot
-15. Klusterointi
+14. Muut admin-toiminnot (pdf)
+15. Klusterointi (pdf)
