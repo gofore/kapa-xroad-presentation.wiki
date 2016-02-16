@@ -17,3 +17,5 @@
 13. Palvelun konffaaminen (demo) ([pdf](pdf/demo.pdf))
 14. Muut admin-toiminnot ([pdf](pdf/admin.pdf))
 15. Klusterointi ([pdf](pdf/kuormanjako.pdf))
+
+Materiaalin käyttö lisenssillä https://creativecommons.org/licenses/by/4.0/deed.fi
