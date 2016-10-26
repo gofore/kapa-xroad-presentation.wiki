@@ -1,5 +1,15 @@
 # KaPA palveluväyläkoulutus 27.10.2016
 
+Uudet PDF:t
+
+0. harjoitusten aiheet([pdf](pdf/0.harjoitusten-aiheet.pdf))
+1. aloitus palveluväylän yleisesittely([pdf](pdf/1.aloitus-palveluvayla-yleisesittely.pdf))
+2. admin([pdf](pdf/2.admin-toiminnot.pdf))
+3. käsitteet([pdf](pdf/3.kasitteet.pdf))
+4. protokolla([pdf](pdf/4.xroad-protokolla.pdf))
+5. adapter([pdf](pdf/5.adapter-service.pdf))
+6. kuormanjako([pdf](pdf/6.kuormanjako.pdf))
+
 ## Aiheet
 
 1. Aamukahvi / esittäytymiset
